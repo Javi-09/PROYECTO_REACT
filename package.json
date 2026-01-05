@@ -1,0 +1,30 @@
+{
+  "name": "curso-react",
+  "version": "1.0.0",
+  "description": "**¡Sígueme en Youtube para más contenido de React y Javascript!** 👉 https://www.youtube.com/midudev",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack",
+    "start": "webpack-dev-server --open",
+    "dev": "webpack serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wilsongus2003/curso-react.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wilsongus2003/curso-react/issues"
+  },
+  "homepage": "https://github.com/wilsongus2003/curso-react#readme",
+  "devDependencies": {
+    "@webpack-cli/serve": "^2.0.5",
+    "html-webpack-plugin": "^3.2.0",
+    "webpack": "^5.88.1",
+    "webpack-cli": "^3.3.12",
+    "webpack-dev-server": "^3.11.3"
+  }
+}
